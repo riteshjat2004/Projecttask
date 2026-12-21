@@ -1,17 +1,21 @@
 # Task 3: Motion Design for Avatar Voiceover Video
 
-Code-driven motion graphics pipeline using **Remotion** (React) + **FFmpeg** that layers synced titles, key callouts, icons, charts, captions, and transitions on top of the provided square (`1x1`) 1080p avatar video while preserving the exact original voiceover and duration.
+Code-driven **Remotion (React)** motion-graphics pipeline layered over the provided `1080×1080` (`1:1`), `25 fps`, `76.08s` avatar voiceover video—preserving the original audio and exact duration while exporting **both `16:9` (`1920×1080`) and `9:16` (`1080×1920`)** MP4s.
 
-## Source Video
-- URL: `https://getexpontential.com/files/1776596708717-stacks_vid_2_1080p_1x1_compressed.mp4`
-- Output targets: `out/final-16x9.mp4` (1920×1080) and `out/final-9x16.mp4` (1080×1920)
+## Outputs
+- `out/final-16x9.mp4` — Landscape 1080p (`1920×1080`, 25 fps, 76.08s, original AAC voiceover)
+- `out/final-9x16.mp4` — Portrait 1080p (`1080×1920`, 25 fps, 76.08s, original AAC voiceover)
+- `out/preview-16x9-npa.png` & `out/preview-9x16-twist.png` — Quick layout inspection stills
 
-## Planned Pipeline
-1. `scripts/fetch_and_probe.py` — Downloads the source video into `assets/source_avatar.mp4` and prints exact duration, FPS, resolution, and audio stream specs via `ffprobe`.
-2. Transcribe voiceover to word-level timestamps in `transcript/captions.json`.
-3. Author scene timings & visual cues in `scenes.config.json` (templated so future videos only swap JSON + video).
-4. Render `16:9` and `9:16` 1080p compositions with Remotion keeping the original audio untouched.
-
-## Design System
-- Palette & typography defined in one theme token file so captions, badges, lower-thirds, and charts stay visually consistent.
-- Because the source avatar is `1:1` square, both layouts frame it inside a designed editorial card/split layout rather than cropping or stretching.
+## Workflow (Reusable Template)
+1. **Download & probe:** `python scripts/fetch_and_probe.py`
+2. **Word-level transcription:** `python scripts/transcribe.py` (uses `faster-whisper` `base` int8 CPU + stdlib WAV reader)
+3. **Clean transcript casing:** `python scripts/clean_captions.py` (fixes `"access bank"` → `"Axis Bank"`)
+4. **Edit scenes:** [`src/data/scenes.json`](src/data/scenes.json) drives all 7 synced chapters (hook, 2.8% NPA trend chart, ~15% credit growth drivers, SBI/ICICI/Axis leaders, deposit war twist bars, ICICI/Kotak winners, closing timeline).
+5. **Visual palette:** [`src/theme.ts`](src/theme.ts) matches the presenter's walnut shelves, gold trophy, and sage plants.
+6. **Render:**
+   ```powershell
+   npm install
+   npm run render:all
+   ```
+   Or preview interactively with `npm run studio`.

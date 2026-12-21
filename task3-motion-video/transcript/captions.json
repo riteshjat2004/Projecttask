@@ -1,0 +1,2182 @@
+{
+  "language": "en",
+  "duration": 76.1,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.54,
+      "text": "Everyone thinks banking is boring, but India's banks just pulled off one of the biggest financial",
+      "words": [
+        {
+          "word": "Everyone",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "thinks",
+          "start": 0.42,
+          "end": 0.76
+        },
+        {
+          "word": "banking",
+          "start": 0.76,
+          "end": 1.0
+        },
+        {
+          "word": "is",
+          "start": 1.0,
+          "end": 1.24
+        },
+        {
+          "word": "boring,",
+          "start": 1.24,
+          "end": 1.5
+        },
+        {
+          "word": "but",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "word": "India's",
+          "start": 2.04,
+          "end": 2.48
+        },
+        {
+          "word": "banks",
+          "start": 2.48,
+          "end": 2.66
+        },
+        {
+          "word": "just",
+          "start": 2.66,
+          "end": 2.86
+        },
+        {
+          "word": "pulled",
+          "start": 2.86,
+          "end": 3.1
+        },
+        {
+          "word": "off",
+          "start": 3.1,
+          "end": 3.34
+        },
+        {
+          "word": "one",
+          "start": 3.34,
+          "end": 3.46
+        },
+        {
+          "word": "of",
+          "start": 3.46,
+          "end": 3.5
+        },
+        {
+          "word": "the",
+          "start": 3.5,
+          "end": 3.64
+        },
+        {
+          "word": "biggest",
+          "start": 3.64,
+          "end": 4.0
+        },
+        {
+          "word": "financial",
+          "start": 4.0,
+          "end": 4.54
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.54,
+      "end": 9.48,
+      "text": "comebacks in decades. Remember the bad loan crisis? Yeah, that era is basically over.",
+      "words": [
+        {
+          "word": "comebacks",
+          "start": 4.54,
+          "end": 4.96
+        },
+        {
+          "word": "in",
+          "start": 4.96,
+          "end": 5.14
+        },
+        {
+          "word": "decades.",
+          "start": 5.14,
+          "end": 5.52
+        },
+        {
+          "word": "Remember",
+          "start": 6.06,
+          "end": 6.32
+        },
+        {
+          "word": "the",
+          "start": 6.32,
+          "end": 6.54
+        },
+        {
+          "word": "bad",
+          "start": 6.54,
+          "end": 6.68
+        },
+        {
+          "word": "loan",
+          "start": 6.68,
+          "end": 6.88
+        },
+        {
+          "word": "crisis?",
+          "start": 6.88,
+          "end": 7.2
+        },
+        {
+          "word": "Yeah,",
+          "start": 7.84,
+          "end": 8.0
+        },
+        {
+          "word": "that",
+          "start": 8.28,
+          "end": 8.42
+        },
+        {
+          "word": "era",
+          "start": 8.42,
+          "end": 8.6
+        },
+        {
+          "word": "is",
+          "start": 8.6,
+          "end": 8.72
+        },
+        {
+          "word": "basically",
+          "start": 8.72,
+          "end": 9.06
+        },
+        {
+          "word": "over.",
+          "start": 9.06,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 10.1,
+      "end": 16.14,
+      "text": "Today, bad loans, NPAs are at a 10-year low, around 2.8%. That's a massive cleanup of the system.",
+      "words": [
+        {
+          "word": "Today,",
+          "start": 10.1,
+          "end": 10.32
+        },
+        {
+          "word": "bad",
+          "start": 10.68,
+          "end": 10.84
+        },
+        {
+          "word": "loans,",
+          "start": 10.84,
+          "end": 11.14
+        },
+        {
+          "word": "NPAs",
+          "start": 11.42,
+          "end": 11.84
+        },
+        {
+          "word": "are",
+          "start": 11.84,
+          "end": 11.92
+        },
+        {
+          "word": "at",
+          "start": 11.92,
+          "end": 12.04
+        },
+        {
+          "word": "a",
+          "start": 12.04,
+          "end": 12.14
+        },
+        {
+          "word": "10",
+          "start": 12.14,
+          "end": 12.34
+        },
+        {
+          "word": "-year",
+          "start": 12.34,
+          "end": 12.56
+        },
+        {
+          "word": "low,",
+          "start": 12.56,
+          "end": 12.76
+        },
+        {
+          "word": "around",
+          "start": 13.16,
+          "end": 13.36
+        },
+        {
+          "word": "2",
+          "start": 13.36,
+          "end": 13.62
+        },
+        {
+          "word": ".8%.",
+          "start": 13.62,
+          "end": 14.4
+        },
+        {
+          "word": "That's",
+          "start": 14.4,
+          "end": 14.74
+        },
+        {
+          "word": "a",
+          "start": 14.74,
+          "end": 14.82
+        },
+        {
+          "word": "massive",
+          "start": 14.82,
+          "end": 15.18
+        },
+        {
+          "word": "cleanup",
+          "start": 15.18,
+          "end": 15.54
+        },
+        {
+          "word": "of",
+          "start": 15.54,
+          "end": 15.7
+        },
+        {
+          "word": "the",
+          "start": 15.7,
+          "end": 15.84
+        },
+        {
+          "word": "system.",
+          "start": 15.84,
+          "end": 16.14
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 16.84,
+      "end": 21.24,
+      "text": "But that's not even the exciting part. Credit demand is exploding. People are buying homes, cars,",
+      "words": [
+        {
+          "word": "But",
+          "start": 16.84,
+          "end": 17.02
+        },
+        {
+          "word": "that's",
+          "start": 17.02,
+          "end": 17.28
+        },
+        {
+          "word": "not",
+          "start": 17.28,
+          "end": 17.34
+        },
+        {
+          "word": "even",
+          "start": 17.34,
+          "end": 17.5
+        },
+        {
+          "word": "the",
+          "start": 17.5,
+          "end": 17.62
+        },
+        {
+          "word": "exciting",
+          "start": 17.62,
+          "end": 17.88
+        },
+        {
+          "word": "part.",
+          "start": 17.88,
+          "end": 18.18
+        },
+        {
+          "word": "Credit",
+          "start": 18.4,
+          "end": 18.56
+        },
+        {
+          "word": "demand",
+          "start": 18.56,
+          "end": 18.84
+        },
+        {
+          "word": "is",
+          "start": 18.84,
+          "end": 19.08
+        },
+        {
+          "word": "exploding.",
+          "start": 19.08,
+          "end": 19.5
+        },
+        {
+          "word": "People",
+          "start": 19.88,
+          "end": 20.12
+        },
+        {
+          "word": "are",
+          "start": 20.12,
+          "end": 20.24
+        },
+        {
+          "word": "buying",
+          "start": 20.24,
+          "end": 20.44
+        },
+        {
+          "word": "homes,",
+          "start": 20.44,
+          "end": 20.72
+        },
+        {
+          "word": "cars,",
+          "start": 20.94,
+          "end": 21.24
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 21.56,
+      "end": 27.5,
+      "text": "businesses are expanding fast. We see close to 15% growth. And the biggest banks like",
+      "words": [
+        {
+          "word": "businesses",
+          "start": 21.56,
+          "end": 21.94
+        },
+        {
+          "word": "are",
+          "start": 21.94,
+          "end": 22.2
+        },
+        {
+          "word": "expanding",
+          "start": 22.2,
+          "end": 22.62
+        },
+        {
+          "word": "fast.",
+          "start": 22.62,
+          "end": 23.04
+        },
+        {
+          "word": "We",
+          "start": 23.62,
+          "end": 23.82
+        },
+        {
+          "word": "see",
+          "start": 23.82,
+          "end": 23.96
+        },
+        {
+          "word": "close",
+          "start": 23.96,
+          "end": 24.28
+        },
+        {
+          "word": "to",
+          "start": 24.28,
+          "end": 24.46
+        },
+        {
+          "word": "15",
+          "start": 24.46,
+          "end": 24.84
+        },
+        {
+          "word": "%",
+          "start": 24.84,
+          "end": 25.12
+        },
+        {
+          "word": "growth.",
+          "start": 25.12,
+          "end": 25.46
+        },
+        {
+          "word": "And",
+          "start": 26.28,
+          "end": 26.48
+        },
+        {
+          "word": "the",
+          "start": 26.48,
+          "end": 26.6
+        },
+        {
+          "word": "biggest",
+          "start": 26.6,
+          "end": 26.9
+        },
+        {
+          "word": "banks",
+          "start": 26.9,
+          "end": 27.24
+        },
+        {
+          "word": "like",
+          "start": 27.24,
+          "end": 27.5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 27.5,
+      "end": 32.94,
+      "text": "State Bank of India, ICICI bank and Axis Bank are reporting record profits while keeping",
+      "words": [
+        {
+          "word": "State",
+          "start": 27.5,
+          "end": 27.72
+        },
+        {
+          "word": "Bank",
+          "start": 27.72,
+          "end": 28.0
+        },
+        {
+          "word": "of",
+          "start": 28.0,
+          "end": 28.18
+        },
+        {
+          "word": "India,",
+          "start": 28.18,
+          "end": 28.5
+        },
+        {
+          "word": "ICICI",
+          "start": 28.66,
+          "end": 29.24
+        },
+        {
+          "word": "bank",
+          "start": 29.24,
+          "end": 29.52
+        },
+        {
+          "word": "and",
+          "start": 29.52,
+          "end": 29.7
+        },
+        {
+          "word": "Axis",
+          "start": 29.7,
+          "end": 29.96
+        },
+        {
+          "word": "Bank",
+          "start": 29.96,
+          "end": 30.38
+        },
+        {
+          "word": "are",
+          "start": 30.38,
+          "end": 30.62
+        },
+        {
+          "word": "reporting",
+          "start": 30.62,
+          "end": 31.14
+        },
+        {
+          "word": "record",
+          "start": 31.14,
+          "end": 31.9
+        },
+        {
+          "word": "profits",
+          "start": 31.9,
+          "end": 32.4
+        },
+        {
+          "word": "while",
+          "start": 32.4,
+          "end": 32.66
+        },
+        {
+          "word": "keeping",
+          "start": 32.66,
+          "end": 32.94
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.94,
+      "end": 40.18,
+      "text": "risks under control. Sounds perfect, right? Well, not quite. Here's the twist. Everyone wants loans,",
+      "words": [
+        {
+          "word": "risks",
+          "start": 32.94,
+          "end": 33.28
+        },
+        {
+          "word": "under",
+          "start": 33.28,
+          "end": 33.62
+        },
+        {
+          "word": "control.",
+          "start": 33.62,
+          "end": 34.06
+        },
+        {
+          "word": "Sounds",
+          "start": 34.54,
+          "end": 34.72
+        },
+        {
+          "word": "perfect,",
+          "start": 34.72,
+          "end": 35.18
+        },
+        {
+          "word": "right?",
+          "start": 35.34,
+          "end": 35.42
+        },
+        {
+          "word": "Well,",
+          "start": 36.16,
+          "end": 36.32
+        },
+        {
+          "word": "not",
+          "start": 36.68,
+          "end": 36.84
+        },
+        {
+          "word": "quite.",
+          "start": 36.84,
+          "end": 37.12
+        },
+        {
+          "word": "Here's",
+          "start": 37.84,
+          "end": 38.22
+        },
+        {
+          "word": "the",
+          "start": 38.22,
+          "end": 38.3
+        },
+        {
+          "word": "twist.",
+          "start": 38.3,
+          "end": 38.54
+        },
+        {
+          "word": "Everyone",
+          "start": 39.24,
+          "end": 39.56
+        },
+        {
+          "word": "wants",
+          "start": 39.56,
+          "end": 39.94
+        },
+        {
+          "word": "loans,",
+          "start": 39.94,
+          "end": 40.18
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 40.68,
+      "end": 46.32,
+      "text": "but fewer people are parking money in savings accounts. So now banks are competing hard for deposits,",
+      "words": [
+        {
+          "word": "but",
+          "start": 40.68,
+          "end": 41.04
+        },
+        {
+          "word": "fewer",
+          "start": 41.04,
+          "end": 41.34
+        },
+        {
+          "word": "people",
+          "start": 41.34,
+          "end": 41.6
+        },
+        {
+          "word": "are",
+          "start": 41.6,
+          "end": 41.76
+        },
+        {
+          "word": "parking",
+          "start": 41.76,
+          "end": 42.06
+        },
+        {
+          "word": "money",
+          "start": 42.06,
+          "end": 42.36
+        },
+        {
+          "word": "in",
+          "start": 42.36,
+          "end": 42.48
+        },
+        {
+          "word": "savings",
+          "start": 42.48,
+          "end": 42.8
+        },
+        {
+          "word": "accounts.",
+          "start": 42.8,
+          "end": 43.06
+        },
+        {
+          "word": "So",
+          "start": 43.82,
+          "end": 43.9
+        },
+        {
+          "word": "now",
+          "start": 43.9,
+          "end": 44.14
+        },
+        {
+          "word": "banks",
+          "start": 44.14,
+          "end": 44.86
+        },
+        {
+          "word": "are",
+          "start": 44.86,
+          "end": 45.0
+        },
+        {
+          "word": "competing",
+          "start": 45.0,
+          "end": 45.38
+        },
+        {
+          "word": "hard",
+          "start": 45.38,
+          "end": 45.7
+        },
+        {
+          "word": "for",
+          "start": 45.7,
+          "end": 45.92
+        },
+        {
+          "word": "deposits,",
+          "start": 45.92,
+          "end": 46.32
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 46.8,
+      "end": 51.62,
+      "text": "and that's quietly putting pressure on their margins. This is the real battle to watch right now.",
+      "words": [
+        {
+          "word": "and",
+          "start": 46.8,
+          "end": 46.94
+        },
+        {
+          "word": "that's",
+          "start": 46.94,
+          "end": 47.24
+        },
+        {
+          "word": "quietly",
+          "start": 47.24,
+          "end": 47.48
+        },
+        {
+          "word": "putting",
+          "start": 47.48,
+          "end": 47.78
+        },
+        {
+          "word": "pressure",
+          "start": 47.78,
+          "end": 48.12
+        },
+        {
+          "word": "on",
+          "start": 48.12,
+          "end": 48.32
+        },
+        {
+          "word": "their",
+          "start": 48.32,
+          "end": 48.44
+        },
+        {
+          "word": "margins.",
+          "start": 48.44,
+          "end": 48.74
+        },
+        {
+          "word": "This",
+          "start": 49.56,
+          "end": 49.86
+        },
+        {
+          "word": "is",
+          "start": 49.86,
+          "end": 49.96
+        },
+        {
+          "word": "the",
+          "start": 49.96,
+          "end": 50.12
+        },
+        {
+          "word": "real",
+          "start": 50.12,
+          "end": 50.36
+        },
+        {
+          "word": "battle",
+          "start": 50.36,
+          "end": 50.68
+        },
+        {
+          "word": "to",
+          "start": 50.68,
+          "end": 50.94
+        },
+        {
+          "word": "watch",
+          "start": 50.94,
+          "end": 51.16
+        },
+        {
+          "word": "right",
+          "start": 51.16,
+          "end": 51.38
+        },
+        {
+          "word": "now.",
+          "start": 51.38,
+          "end": 51.62
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 51.62,
+      "end": 58.68,
+      "text": "So what matters going forward? Not just growth, but which banks have the cheapest and most",
+      "words": [
+        {
+          "word": "So",
+          "start": 51.62,
+          "end": 52.38
+        },
+        {
+          "word": "what",
+          "start": 52.38,
+          "end": 52.98
+        },
+        {
+          "word": "matters",
+          "start": 52.98,
+          "end": 53.4
+        },
+        {
+          "word": "going",
+          "start": 53.4,
+          "end": 53.7
+        },
+        {
+          "word": "forward?",
+          "start": 53.7,
+          "end": 54.12
+        },
+        {
+          "word": "Not",
+          "start": 54.32,
+          "end": 54.4
+        },
+        {
+          "word": "just",
+          "start": 54.4,
+          "end": 54.7
+        },
+        {
+          "word": "growth,",
+          "start": 54.7,
+          "end": 54.98
+        },
+        {
+          "word": "but",
+          "start": 55.76,
+          "end": 55.98
+        },
+        {
+          "word": "which",
+          "start": 55.98,
+          "end": 56.34
+        },
+        {
+          "word": "banks",
+          "start": 56.34,
+          "end": 56.7
+        },
+        {
+          "word": "have",
+          "start": 56.7,
+          "end": 57.02
+        },
+        {
+          "word": "the",
+          "start": 57.02,
+          "end": 57.4
+        },
+        {
+          "word": "cheapest",
+          "start": 57.4,
+          "end": 58.12
+        },
+        {
+          "word": "and",
+          "start": 58.12,
+          "end": 58.42
+        },
+        {
+          "word": "most",
+          "start": 58.42,
+          "end": 58.68
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 58.68,
+      "end": 65.06,
+      "text": "stable deposits? Banks like ICICI bank and Kotak Mahindra bank are better positioned to win this",
+      "words": [
+        {
+          "word": "stable",
+          "start": 58.68,
+          "end": 59.02
+        },
+        {
+          "word": "deposits?",
+          "start": 59.02,
+          "end": 59.64
+        },
+        {
+          "word": "Banks",
+          "start": 60.38,
+          "end": 60.74
+        },
+        {
+          "word": "like",
+          "start": 60.74,
+          "end": 60.98
+        },
+        {
+          "word": "ICICI",
+          "start": 60.98,
+          "end": 61.58
+        },
+        {
+          "word": "bank",
+          "start": 61.58,
+          "end": 61.82
+        },
+        {
+          "word": "and",
+          "start": 61.82,
+          "end": 62.02
+        },
+        {
+          "word": "Kotak",
+          "start": 62.02,
+          "end": 62.3
+        },
+        {
+          "word": "Mahindra",
+          "start": 62.3,
+          "end": 62.58
+        },
+        {
+          "word": "bank",
+          "start": 62.58,
+          "end": 62.88
+        },
+        {
+          "word": "are",
+          "start": 62.88,
+          "end": 63.52
+        },
+        {
+          "word": "better",
+          "start": 63.52,
+          "end": 63.94
+        },
+        {
+          "word": "positioned",
+          "start": 63.94,
+          "end": 64.42
+        },
+        {
+          "word": "to",
+          "start": 64.42,
+          "end": 64.68
+        },
+        {
+          "word": "win",
+          "start": 64.68,
+          "end": 64.86
+        },
+        {
+          "word": "this",
+          "start": 64.86,
+          "end": 65.06
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 65.06,
+      "end": 72.28,
+      "text": "deposit war. Bottom line, India's banking sector has moved from cleaning up to earning big.",
+      "words": [
+        {
+          "word": "deposit",
+          "start": 65.06,
+          "end": 65.38
+        },
+        {
+          "word": "war.",
+          "start": 65.38,
+          "end": 65.66
+        },
+        {
+          "word": "Bottom",
+          "start": 66.38,
+          "end": 66.44
+        },
+        {
+          "word": "line,",
+          "start": 66.44,
+          "end": 66.66
+        },
+        {
+          "word": "India's",
+          "start": 67.04,
+          "end": 67.56
+        },
+        {
+          "word": "banking",
+          "start": 67.56,
+          "end": 67.86
+        },
+        {
+          "word": "sector",
+          "start": 67.86,
+          "end": 68.34
+        },
+        {
+          "word": "has",
+          "start": 68.34,
+          "end": 69.0
+        },
+        {
+          "word": "moved",
+          "start": 69.0,
+          "end": 69.46
+        },
+        {
+          "word": "from",
+          "start": 69.46,
+          "end": 69.96
+        },
+        {
+          "word": "cleaning",
+          "start": 69.96,
+          "end": 70.7
+        },
+        {
+          "word": "up",
+          "start": 70.7,
+          "end": 71.02
+        },
+        {
+          "word": "to",
+          "start": 71.02,
+          "end": 71.62
+        },
+        {
+          "word": "earning",
+          "start": 71.62,
+          "end": 71.94
+        },
+        {
+          "word": "big.",
+          "start": 71.94,
+          "end": 72.28
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 72.98,
+      "end": 75.84,
+      "text": "And if you're betting on India's growth story, this is the backbone powering it.",
+      "words": [
+        {
+          "word": "And",
+          "start": 72.98,
+          "end": 73.2
+        },
+        {
+          "word": "if",
+          "start": 73.2,
+          "end": 73.3
+        },
+        {
+          "word": "you're",
+          "start": 73.3,
+          "end": 73.42
+        },
+        {
+          "word": "betting",
+          "start": 73.42,
+          "end": 73.6
+        },
+        {
+          "word": "on",
+          "start": 73.6,
+          "end": 73.76
+        },
+        {
+          "word": "India's",
+          "start": 73.76,
+          "end": 74.14
+        },
+        {
+          "word": "growth",
+          "start": 74.14,
+          "end": 74.3
+        },
+        {
+          "word": "story,",
+          "start": 74.3,
+          "end": 74.58
+        },
+        {
+          "word": "this",
+          "start": 74.68,
+          "end": 74.8
+        },
+        {
+          "word": "is",
+          "start": 74.8,
+          "end": 74.88
+        },
+        {
+          "word": "the",
+          "start": 74.88,
+          "end": 75.0
+        },
+        {
+          "word": "backbone",
+          "start": 75.0,
+          "end": 75.3
+        },
+        {
+          "word": "powering",
+          "start": 75.3,
+          "end": 75.74
+        },
+        {
+          "word": "it.",
+          "start": 75.74,
+          "end": 75.84
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Everyone",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "thinks",
+      "start": 0.42,
+      "end": 0.76
+    },
+    {
+      "word": "banking",
+      "start": 0.76,
+      "end": 1.0
+    },
+    {
+      "word": "is",
+      "start": 1.0,
+      "end": 1.24
+    },
+    {
+      "word": "boring,",
+      "start": 1.24,
+      "end": 1.5
+    },
+    {
+      "word": "but",
+      "start": 1.88,
+      "end": 2.04
+    },
+    {
+      "word": "India's",
+      "start": 2.04,
+      "end": 2.48
+    },
+    {
+      "word": "banks",
+      "start": 2.48,
+      "end": 2.66
+    },
+    {
+      "word": "just",
+      "start": 2.66,
+      "end": 2.86
+    },
+    {
+      "word": "pulled",
+      "start": 2.86,
+      "end": 3.1
+    },
+    {
+      "word": "off",
+      "start": 3.1,
+      "end": 3.34
+    },
+    {
+      "word": "one",
+      "start": 3.34,
+      "end": 3.46
+    },
+    {
+      "word": "of",
+      "start": 3.46,
+      "end": 3.5
+    },
+    {
+      "word": "the",
+      "start": 3.5,
+      "end": 3.64
+    },
+    {
+      "word": "biggest",
+      "start": 3.64,
+      "end": 4.0
+    },
+    {
+      "word": "financial",
+      "start": 4.0,
+      "end": 4.54
+    },
+    {
+      "word": "comebacks",
+      "start": 4.54,
+      "end": 4.96
+    },
+    {
+      "word": "in",
+      "start": 4.96,
+      "end": 5.14
+    },
+    {
+      "word": "decades.",
+      "start": 5.14,
+      "end": 5.52
+    },
+    {
+      "word": "Remember",
+      "start": 6.06,
+      "end": 6.32
+    },
+    {
+      "word": "the",
+      "start": 6.32,
+      "end": 6.54
+    },
+    {
+      "word": "bad",
+      "start": 6.54,
+      "end": 6.68
+    },
+    {
+      "word": "loan",
+      "start": 6.68,
+      "end": 6.88
+    },
+    {
+      "word": "crisis?",
+      "start": 6.88,
+      "end": 7.2
+    },
+    {
+      "word": "Yeah,",
+      "start": 7.84,
+      "end": 8.0
+    },
+    {
+      "word": "that",
+      "start": 8.28,
+      "end": 8.42
+    },
+    {
+      "word": "era",
+      "start": 8.42,
+      "end": 8.6
+    },
+    {
+      "word": "is",
+      "start": 8.6,
+      "end": 8.72
+    },
+    {
+      "word": "basically",
+      "start": 8.72,
+      "end": 9.06
+    },
+    {
+      "word": "over.",
+      "start": 9.06,
+      "end": 9.48
+    },
+    {
+      "word": "Today,",
+      "start": 10.1,
+      "end": 10.32
+    },
+    {
+      "word": "bad",
+      "start": 10.68,
+      "end": 10.84
+    },
+    {
+      "word": "loans,",
+      "start": 10.84,
+      "end": 11.14
+    },
+    {
+      "word": "NPAs",
+      "start": 11.42,
+      "end": 11.84
+    },
+    {
+      "word": "are",
+      "start": 11.84,
+      "end": 11.92
+    },
+    {
+      "word": "at",
+      "start": 11.92,
+      "end": 12.04
+    },
+    {
+      "word": "a",
+      "start": 12.04,
+      "end": 12.14
+    },
+    {
+      "word": "10",
+      "start": 12.14,
+      "end": 12.34
+    },
+    {
+      "word": "-year",
+      "start": 12.34,
+      "end": 12.56
+    },
+    {
+      "word": "low,",
+      "start": 12.56,
+      "end": 12.76
+    },
+    {
+      "word": "around",
+      "start": 13.16,
+      "end": 13.36
+    },
+    {
+      "word": "2",
+      "start": 13.36,
+      "end": 13.62
+    },
+    {
+      "word": ".8%.",
+      "start": 13.62,
+      "end": 14.4
+    },
+    {
+      "word": "That's",
+      "start": 14.4,
+      "end": 14.74
+    },
+    {
+      "word": "a",
+      "start": 14.74,
+      "end": 14.82
+    },
+    {
+      "word": "massive",
+      "start": 14.82,
+      "end": 15.18
+    },
+    {
+      "word": "cleanup",
+      "start": 15.18,
+      "end": 15.54
+    },
+    {
+      "word": "of",
+      "start": 15.54,
+      "end": 15.7
+    },
+    {
+      "word": "the",
+      "start": 15.7,
+      "end": 15.84
+    },
+    {
+      "word": "system.",
+      "start": 15.84,
+      "end": 16.14
+    },
+    {
+      "word": "But",
+      "start": 16.84,
+      "end": 17.02
+    },
+    {
+      "word": "that's",
+      "start": 17.02,
+      "end": 17.28
+    },
+    {
+      "word": "not",
+      "start": 17.28,
+      "end": 17.34
+    },
+    {
+      "word": "even",
+      "start": 17.34,
+      "end": 17.5
+    },
+    {
+      "word": "the",
+      "start": 17.5,
+      "end": 17.62
+    },
+    {
+      "word": "exciting",
+      "start": 17.62,
+      "end": 17.88
+    },
+    {
+      "word": "part.",
+      "start": 17.88,
+      "end": 18.18
+    },
+    {
+      "word": "Credit",
+      "start": 18.4,
+      "end": 18.56
+    },
+    {
+      "word": "demand",
+      "start": 18.56,
+      "end": 18.84
+    },
+    {
+      "word": "is",
+      "start": 18.84,
+      "end": 19.08
+    },
+    {
+      "word": "exploding.",
+      "start": 19.08,
+      "end": 19.5
+    },
+    {
+      "word": "People",
+      "start": 19.88,
+      "end": 20.12
+    },
+    {
+      "word": "are",
+      "start": 20.12,
+      "end": 20.24
+    },
+    {
+      "word": "buying",
+      "start": 20.24,
+      "end": 20.44
+    },
+    {
+      "word": "homes,",
+      "start": 20.44,
+      "end": 20.72
+    },
+    {
+      "word": "cars,",
+      "start": 20.94,
+      "end": 21.24
+    },
+    {
+      "word": "businesses",
+      "start": 21.56,
+      "end": 21.94
+    },
+    {
+      "word": "are",
+      "start": 21.94,
+      "end": 22.2
+    },
+    {
+      "word": "expanding",
+      "start": 22.2,
+      "end": 22.62
+    },
+    {
+      "word": "fast.",
+      "start": 22.62,
+      "end": 23.04
+    },
+    {
+      "word": "We",
+      "start": 23.62,
+      "end": 23.82
+    },
+    {
+      "word": "see",
+      "start": 23.82,
+      "end": 23.96
+    },
+    {
+      "word": "close",
+      "start": 23.96,
+      "end": 24.28
+    },
+    {
+      "word": "to",
+      "start": 24.28,
+      "end": 24.46
+    },
+    {
+      "word": "15",
+      "start": 24.46,
+      "end": 24.84
+    },
+    {
+      "word": "%",
+      "start": 24.84,
+      "end": 25.12
+    },
+    {
+      "word": "growth.",
+      "start": 25.12,
+      "end": 25.46
+    },
+    {
+      "word": "And",
+      "start": 26.28,
+      "end": 26.48
+    },
+    {
+      "word": "the",
+      "start": 26.48,
+      "end": 26.6
+    },
+    {
+      "word": "biggest",
+      "start": 26.6,
+      "end": 26.9
+    },
+    {
+      "word": "banks",
+      "start": 26.9,
+      "end": 27.24
+    },
+    {
+      "word": "like",
+      "start": 27.24,
+      "end": 27.5
+    },
+    {
+      "word": "State",
+      "start": 27.5,
+      "end": 27.72
+    },
+    {
+      "word": "Bank",
+      "start": 27.72,
+      "end": 28.0
+    },
+    {
+      "word": "of",
+      "start": 28.0,
+      "end": 28.18
+    },
+    {
+      "word": "India,",
+      "start": 28.18,
+      "end": 28.5
+    },
+    {
+      "word": "ICICI",
+      "start": 28.66,
+      "end": 29.24
+    },
+    {
+      "word": "bank",
+      "start": 29.24,
+      "end": 29.52
+    },
+    {
+      "word": "and",
+      "start": 29.52,
+      "end": 29.7
+    },
+    {
+      "word": "Axis",
+      "start": 29.7,
+      "end": 29.96
+    },
+    {
+      "word": "Bank",
+      "start": 29.96,
+      "end": 30.38
+    },
+    {
+      "word": "are",
+      "start": 30.38,
+      "end": 30.62
+    },
+    {
+      "word": "reporting",
+      "start": 30.62,
+      "end": 31.14
+    },
+    {
+      "word": "record",
+      "start": 31.14,
+      "end": 31.9
+    },
+    {
+      "word": "profits",
+      "start": 31.9,
+      "end": 32.4
+    },
+    {
+      "word": "while",
+      "start": 32.4,
+      "end": 32.66
+    },
+    {
+      "word": "keeping",
+      "start": 32.66,
+      "end": 32.94
+    },
+    {
+      "word": "risks",
+      "start": 32.94,
+      "end": 33.28
+    },
+    {
+      "word": "under",
+      "start": 33.28,
+      "end": 33.62
+    },
+    {
+      "word": "control.",
+      "start": 33.62,
+      "end": 34.06
+    },
+    {
+      "word": "Sounds",
+      "start": 34.54,
+      "end": 34.72
+    },
+    {
+      "word": "perfect,",
+      "start": 34.72,
+      "end": 35.18
+    },
+    {
+      "word": "right?",
+      "start": 35.34,
+      "end": 35.42
+    },
+    {
+      "word": "Well,",
+      "start": 36.16,
+      "end": 36.32
+    },
+    {
+      "word": "not",
+      "start": 36.68,
+      "end": 36.84
+    },
+    {
+      "word": "quite.",
+      "start": 36.84,
+      "end": 37.12
+    },
+    {
+      "word": "Here's",
+      "start": 37.84,
+      "end": 38.22
+    },
+    {
+      "word": "the",
+      "start": 38.22,
+      "end": 38.3
+    },
+    {
+      "word": "twist.",
+      "start": 38.3,
+      "end": 38.54
+    },
+    {
+      "word": "Everyone",
+      "start": 39.24,
+      "end": 39.56
+    },
+    {
+      "word": "wants",
+      "start": 39.56,
+      "end": 39.94
+    },
+    {
+      "word": "loans,",
+      "start": 39.94,
+      "end": 40.18
+    },
+    {
+      "word": "but",
+      "start": 40.68,
+      "end": 41.04
+    },
+    {
+      "word": "fewer",
+      "start": 41.04,
+      "end": 41.34
+    },
+    {
+      "word": "people",
+      "start": 41.34,
+      "end": 41.6
+    },
+    {
+      "word": "are",
+      "start": 41.6,
+      "end": 41.76
+    },
+    {
+      "word": "parking",
+      "start": 41.76,
+      "end": 42.06
+    },
+    {
+      "word": "money",
+      "start": 42.06,
+      "end": 42.36
+    },
+    {
+      "word": "in",
+      "start": 42.36,
+      "end": 42.48
+    },
+    {
+      "word": "savings",
+      "start": 42.48,
+      "end": 42.8
+    },
+    {
+      "word": "accounts.",
+      "start": 42.8,
+      "end": 43.06
+    },
+    {
+      "word": "So",
+      "start": 43.82,
+      "end": 43.9
+    },
+    {
+      "word": "now",
+      "start": 43.9,
+      "end": 44.14
+    },
+    {
+      "word": "banks",
+      "start": 44.14,
+      "end": 44.86
+    },
+    {
+      "word": "are",
+      "start": 44.86,
+      "end": 45.0
+    },
+    {
+      "word": "competing",
+      "start": 45.0,
+      "end": 45.38
+    },
+    {
+      "word": "hard",
+      "start": 45.38,
+      "end": 45.7
+    },
+    {
+      "word": "for",
+      "start": 45.7,
+      "end": 45.92
+    },
+    {
+      "word": "deposits,",
+      "start": 45.92,
+      "end": 46.32
+    },
+    {
+      "word": "and",
+      "start": 46.8,
+      "end": 46.94
+    },
+    {
+      "word": "that's",
+      "start": 46.94,
+      "end": 47.24
+    },
+    {
+      "word": "quietly",
+      "start": 47.24,
+      "end": 47.48
+    },
+    {
+      "word": "putting",
+      "start": 47.48,
+      "end": 47.78
+    },
+    {
+      "word": "pressure",
+      "start": 47.78,
+      "end": 48.12
+    },
+    {
+      "word": "on",
+      "start": 48.12,
+      "end": 48.32
+    },
+    {
+      "word": "their",
+      "start": 48.32,
+      "end": 48.44
+    },
+    {
+      "word": "margins.",
+      "start": 48.44,
+      "end": 48.74
+    },
+    {
+      "word": "This",
+      "start": 49.56,
+      "end": 49.86
+    },
+    {
+      "word": "is",
+      "start": 49.86,
+      "end": 49.96
+    },
+    {
+      "word": "the",
+      "start": 49.96,
+      "end": 50.12
+    },
+    {
+      "word": "real",
+      "start": 50.12,
+      "end": 50.36
+    },
+    {
+      "word": "battle",
+      "start": 50.36,
+      "end": 50.68
+    },
+    {
+      "word": "to",
+      "start": 50.68,
+      "end": 50.94
+    },
+    {
+      "word": "watch",
+      "start": 50.94,
+      "end": 51.16
+    },
+    {
+      "word": "right",
+      "start": 51.16,
+      "end": 51.38
+    },
+    {
+      "word": "now.",
+      "start": 51.38,
+      "end": 51.62
+    },
+    {
+      "word": "So",
+      "start": 51.62,
+      "end": 52.38
+    },
+    {
+      "word": "what",
+      "start": 52.38,
+      "end": 52.98
+    },
+    {
+      "word": "matters",
+      "start": 52.98,
+      "end": 53.4
+    },
+    {
+      "word": "going",
+      "start": 53.4,
+      "end": 53.7
+    },
+    {
+      "word": "forward?",
+      "start": 53.7,
+      "end": 54.12
+    },
+    {
+      "word": "Not",
+      "start": 54.32,
+      "end": 54.4
+    },
+    {
+      "word": "just",
+      "start": 54.4,
+      "end": 54.7
+    },
+    {
+      "word": "growth,",
+      "start": 54.7,
+      "end": 54.98
+    },
+    {
+      "word": "but",
+      "start": 55.76,
+      "end": 55.98
+    },
+    {
+      "word": "which",
+      "start": 55.98,
+      "end": 56.34
+    },
+    {
+      "word": "banks",
+      "start": 56.34,
+      "end": 56.7
+    },
+    {
+      "word": "have",
+      "start": 56.7,
+      "end": 57.02
+    },
+    {
+      "word": "the",
+      "start": 57.02,
+      "end": 57.4
+    },
+    {
+      "word": "cheapest",
+      "start": 57.4,
+      "end": 58.12
+    },
+    {
+      "word": "and",
+      "start": 58.12,
+      "end": 58.42
+    },
+    {
+      "word": "most",
+      "start": 58.42,
+      "end": 58.68
+    },
+    {
+      "word": "stable",
+      "start": 58.68,
+      "end": 59.02
+    },
+    {
+      "word": "deposits?",
+      "start": 59.02,
+      "end": 59.64
+    },
+    {
+      "word": "Banks",
+      "start": 60.38,
+      "end": 60.74
+    },
+    {
+      "word": "like",
+      "start": 60.74,
+      "end": 60.98
+    },
+    {
+      "word": "ICICI",
+      "start": 60.98,
+      "end": 61.58
+    },
+    {
+      "word": "bank",
+      "start": 61.58,
+      "end": 61.82
+    },
+    {
+      "word": "and",
+      "start": 61.82,
+      "end": 62.02
+    },
+    {
+      "word": "Kotak",
+      "start": 62.02,
+      "end": 62.3
+    },
+    {
+      "word": "Mahindra",
+      "start": 62.3,
+      "end": 62.58
+    },
+    {
+      "word": "bank",
+      "start": 62.58,
+      "end": 62.88
+    },
+    {
+      "word": "are",
+      "start": 62.88,
+      "end": 63.52
+    },
+    {
+      "word": "better",
+      "start": 63.52,
+      "end": 63.94
+    },
+    {
+      "word": "positioned",
+      "start": 63.94,
+      "end": 64.42
+    },
+    {
+      "word": "to",
+      "start": 64.42,
+      "end": 64.68
+    },
+    {
+      "word": "win",
+      "start": 64.68,
+      "end": 64.86
+    },
+    {
+      "word": "this",
+      "start": 64.86,
+      "end": 65.06
+    },
+    {
+      "word": "deposit",
+      "start": 65.06,
+      "end": 65.38
+    },
+    {
+      "word": "war.",
+      "start": 65.38,
+      "end": 65.66
+    },
+    {
+      "word": "Bottom",
+      "start": 66.38,
+      "end": 66.44
+    },
+    {
+      "word": "line,",
+      "start": 66.44,
+      "end": 66.66
+    },
+    {
+      "word": "India's",
+      "start": 67.04,
+      "end": 67.56
+    },
+    {
+      "word": "banking",
+      "start": 67.56,
+      "end": 67.86
+    },
+    {
+      "word": "sector",
+      "start": 67.86,
+      "end": 68.34
+    },
+    {
+      "word": "has",
+      "start": 68.34,
+      "end": 69.0
+    },
+    {
+      "word": "moved",
+      "start": 69.0,
+      "end": 69.46
+    },
+    {
+      "word": "from",
+      "start": 69.46,
+      "end": 69.96
+    },
+    {
+      "word": "cleaning",
+      "start": 69.96,
+      "end": 70.7
+    },
+    {
+      "word": "up",
+      "start": 70.7,
+      "end": 71.02
+    },
+    {
+      "word": "to",
+      "start": 71.02,
+      "end": 71.62
+    },
+    {
+      "word": "earning",
+      "start": 71.62,
+      "end": 71.94
+    },
+    {
+      "word": "big.",
+      "start": 71.94,
+      "end": 72.28
+    },
+    {
+      "word": "And",
+      "start": 72.98,
+      "end": 73.2
+    },
+    {
+      "word": "if",
+      "start": 73.2,
+      "end": 73.3
+    },
+    {
+      "word": "you're",
+      "start": 73.3,
+      "end": 73.42
+    },
+    {
+      "word": "betting",
+      "start": 73.42,
+      "end": 73.6
+    },
+    {
+      "word": "on",
+      "start": 73.6,
+      "end": 73.76
+    },
+    {
+      "word": "India's",
+      "start": 73.76,
+      "end": 74.14
+    },
+    {
+      "word": "growth",
+      "start": 74.14,
+      "end": 74.3
+    },
+    {
+      "word": "story,",
+      "start": 74.3,
+      "end": 74.58
+    },
+    {
+      "word": "this",
+      "start": 74.68,
+      "end": 74.8
+    },
+    {
+      "word": "is",
+      "start": 74.8,
+      "end": 74.88
+    },
+    {
+      "word": "the",
+      "start": 74.88,
+      "end": 75.0
+    },
+    {
+      "word": "backbone",
+      "start": 75.0,
+      "end": 75.3
+    },
+    {
+      "word": "powering",
+      "start": 75.3,
+      "end": 75.74
+    },
+    {
+      "word": "it.",
+      "start": 75.74,
+      "end": 75.84
+    }
+  ]
+}

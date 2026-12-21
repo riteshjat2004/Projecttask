@@ -1,28 +1,37 @@
 # AI Native Innovator Interview — 5-Task Monorepo
 
-A clean, modular workspace containing all 5 interview deliverables. Each task is independently runnable with shared environment configuration in [`.env.example`](.env.example).
+All 5 interview deliverables built as clean, independently runnable prototypes with zero cloud API keys or MongoDB clusters required. Everything runs locally using **SQLite** + **local Ollama (`llama3.2:3b` for chat/tool-calling, `bge-m3:latest` for RAG embeddings)**, with graceful deterministic fallbacks whenever Ollama is stopped.
 
 | Task | Folder | Stack | Port | Status |
 |------|--------|-------|------|--------|
-| 1. Customer Support Agent with Ticketing | [`task1-support-agent/`](task1-support-agent/) | FastAPI + SQLite + Tool Calling + Web UI | `8001` | Foundation Ready |
-| 2. Stock News Lookup Automation | [`task2-stock-news/`](task2-stock-news/) | FastAPI + Multi-Source RSS/Scraper + Dedup + Web UI | `8002` | Foundation Ready |
-| 3. Motion Design for Avatar Voiceover Video | [`task3-motion-video/`](task3-motion-video/) | Remotion (React) + FFmpeg + Timestamped Captions | — | Foundation Ready |
-| 4. Hiring Landing Page with Interest Form | [`task4-hiring-page/`](task4-hiring-page/) | Full-stack Web App + Validation + Pluggable Storage | `3004` | Foundation Ready |
-| 5. Grounded Chatbot on Indian Financial News | [`task5-news-rag/`](task5-news-rag/) | Polite Scraper + Hybrid RAG (BM25 + Embeddings) + Citations | `8005` | Foundation Ready |
+| 1. Customer Support Agent with Ticketing | [`task1-support-agent/`](task1-support-agent/) | FastAPI + SQLite + Ollama Tool Calling + Voice UI + Dashboard | `8001` | Complete & Tested |
+| 2. Stock News Lookup Automation | [`task2-stock-news/`](task2-stock-news/) | FastAPI + 3-Source RSS + Dedup + Sentiment + Watchlist Digest | `8002` | Complete & Live-Verified |
+| 3. Motion Design for Avatar Voiceover Video | [`task3-motion-video/`](task3-motion-video/) | Remotion (React) + Whisper + FFmpeg (16:9 & 9:16 @ 1080p) | — | 16:9 Complete · 9:16 Rendering |
+| 4. Hiring Landing Page with Interest Form | [`task4-hiring-page/`](task4-hiring-page/) | FastAPI + Responsive Editorial UI + Resume Upload + `/admin` | `3004` | Complete & Tested |
+| 5. Grounded Chatbot on Indian Financial News | [`task5-news-rag/`](task5-news-rag/) | Polite Scraper (500 Articles) + Hybrid BM25/`bge-m3` RAG + Citations | `8005` | Complete (4/4 Eval) |
 
-## Quick Start
+## Quick Launch Commands
 
-This repo defaults to **local Ollama** (`llama3.2:3b` for chat/tool calling, `bge-m3:latest` for RAG embeddings)—no cloud API keys required.
+```powershell
+# Task 1 — Support Agent & Ticketing Dashboard
+cd d:\Projecttask\task1-support-agent; uvicorn app.main:app --reload --port 8001
 
-1. Start Ollama locally (`ollama serve` or launch the Ollama app).
-2. Copy `.env.example` to `.env` if you want to customize models or ports.
-3. Run the environment checker:
-   ```bash
-   python scripts/check_env.py
-   ```
-4. Navigate into any task folder (`task1-support-agent/` … `task5-news-rag/`) and follow its `README.md`.
+# Task 2 — Stock News Lookup & Watchlist Digest
+cd d:\Projecttask\task2-stock-news; uvicorn app.main:app --reload --port 8002
 
-## Shared Architecture Notes
-- **Local-first Ollama client:** [`shared/ollama_client.py`](shared/ollama_client.py) provides zero-dependency chat, tool-calling, and embedding helpers for Tasks 1, 2, and 5 (with graceful fallback/mock support if Ollama is stopped).
-- **Shared configuration & safety:** All secrets stay in `.env` (gitignored); scraped data, uploads, SQLite databases, and rendered MP4s stay out of Git history.
-- **Verification-first:** Every task includes explicit schemas, error handling, and verification scripts/checks before moving to the next milestone.
+# Task 3 — Motion Video (outputs in task3-motion-video/out/)
+cd d:\Projecttask\task3-motion-video; npm run studio   # interactive preview
+
+# Task 4 — Hiring Landing Page & Admin Console (default token: dev-admin-123)
+cd d:\Projecttask\task4-hiring-page; uvicorn server.main:app --reload --port 3004
+
+# Task 5 — 500-Article Grounded Financial News Chatbot
+cd d:\Projecttask\task5-news-rag; uvicorn app.main:app --reload --port 8005
+# Optional: enable dense vector search alongside BM25 when Ollama is running:
+python -m indexing.chunk_and_index --embed
+```
+
+## Notes
+- **Ollama:** Start the Ollama app or `ollama serve` for live `llama3.2:3b` / `bge-m3:latest` inference. All tasks remain fully demoable even if Ollama is stopped.
+- **No external DB needed:** All persistence is local (`SQLite` for Tasks 1 & 5, atomic JSON + disk uploads for Task 4).
+- **Environment check:** `python scripts/check_env.py`

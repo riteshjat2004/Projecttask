@@ -1,0 +1,87 @@
+{
+  "fps": 25,
+  "durationSeconds": 76.08,
+  "durationInFrames": 1902,
+  "videoFile": "source_avatar.mp4",
+  "seriesLabel": "INDIA MACRO BRIEF",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "start": 0.0,
+      "end": 10.1,
+      "kicker": "FINANCIAL COMEBACK",
+      "title": "India's Banks Just Pulled Off a Decade-Defining Turnaround",
+      "subtitle": "Remember the bad loan crisis? That era is over."
+    },
+    {
+      "id": "npa-low",
+      "type": "stat-trend",
+      "start": 10.1,
+      "end": 16.84,
+      "kicker": "SYSTEM CLEANUP",
+      "metric": "2.8%",
+      "metricLabel": "Gross NPAs · 10-Year Low",
+      "note": "Massive balance-sheet cleanup across Indian banking."
+    },
+    {
+      "id": "credit-boom",
+      "type": "credit-boom",
+      "start": 16.84,
+      "end": 27.5,
+      "kicker": "EXPLODING DEMAND",
+      "metric": "~15%",
+      "metricLabel": "Annual Credit Growth",
+      "drivers": [
+        { "label": "Homes", "cue": 19.6 },
+        { "label": "Cars", "cue": 20.5 },
+        { "label": "Businesses", "cue": 21.6 }
+      ]
+    },
+    {
+      "id": "record-profits",
+      "type": "bank-leaders",
+      "start": 27.5,
+      "end": 36.2,
+      "kicker": "RECORD EARNINGS",
+      "title": "Top Lenders, Record Profits",
+      "banks": [
+        { "name": "State Bank of India", "tag": "PSU Leader", "cue": 27.5 },
+        { "name": "ICICI Bank", "tag": "Private Leader", "cue": 29.2 },
+        { "name": "Axis Bank", "tag": "Risk Controlled", "cue": 30.8 }
+      ]
+    },
+    {
+      "id": "deposit-twist",
+      "type": "deposit-twist",
+      "start": 36.2,
+      "end": 51.62,
+      "kicker": "HERE'S THE TWIST",
+      "title": "The Real Battle: Deposits vs. Loans",
+      "leftLabel": "Loan Demand",
+      "rightLabel": "Savings Deposits",
+      "callout": "Rising Deposit Competition → Margin Pressure"
+    },
+    {
+      "id": "deposit-winners",
+      "type": "deposit-winners",
+      "start": 51.62,
+      "end": 66.2,
+      "kicker": "WHO WINS GOING FORWARD?",
+      "title": "Cheapest & Most Stable Deposits",
+      "winners": [
+        { "name": "ICICI Bank", "highlight": "Strong CASA & granular retail base", "cue": 60.0 },
+        { "name": "Kotak Mahindra Bank", "highlight": "Disciplined low-cost deposit franchise", "cue": 62.0 }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro-timeline",
+      "start": 66.2,
+      "end": 76.08,
+      "kicker": "BOTTOM LINE",
+      "title": "The Backbone Powering India's Growth Story",
+      "steps": ["Cleanup", "Credit Boom", "Deposit War", "Earning Big"]
+    }
+  ]
+}

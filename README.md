@@ -12,14 +12,17 @@ A clean, modular workspace containing all 5 interview deliverables. Each task is
 
 ## Quick Start
 
-1. Copy `.env.example` to `.env` and fill in your preferred LLM API key (or keep `LLM_PROVIDER=mock` while testing locally).
-2. Run the environment checker:
+This repo defaults to **local Ollama** (`llama3.2:3b` for chat/tool calling, `bge-m3:latest` for RAG embeddings)—no cloud API keys required.
+
+1. Start Ollama locally (`ollama serve` or launch the Ollama app).
+2. Copy `.env.example` to `.env` if you want to customize models or ports.
+3. Run the environment checker:
    ```bash
    python scripts/check_env.py
    ```
-3. Navigate into any task folder (`task1-support-agent/` … `task5-news-rag/`) and follow its `README.md`.
+4. Navigate into any task folder (`task1-support-agent/` … `task5-news-rag/`) and follow its `README.md`.
 
 ## Shared Architecture Notes
-- **Provider-agnostic LLM layer:** Tasks 1, 2, and 5 use clean adapters so switching between Gemini, OpenAI, and deterministic mock mode requires only changing `.env`.
+- **Local-first Ollama client:** [`shared/ollama_client.py`](shared/ollama_client.py) provides zero-dependency chat, tool-calling, and embedding helpers for Tasks 1, 2, and 5 (with graceful fallback/mock support if Ollama is stopped).
 - **Shared configuration & safety:** All secrets stay in `.env` (gitignored); scraped data, uploads, SQLite databases, and rendered MP4s stay out of Git history.
 - **Verification-first:** Every task includes explicit schemas, error handling, and verification scripts/checks before moving to the next milestone.

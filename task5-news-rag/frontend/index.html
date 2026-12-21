@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IndiaFinRAG — Grounded Financial News Chatbot</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">₹</div>
+      <div>
+        <h1>IndiaFinRAG</h1>
+        <p class="subtitle">Grounded in 500 Indian Financial News Articles · Hybrid BM25 + Ollama bge-m3</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <span id="corpusPill" class="pill">Loading corpus...</span>
+      <span id="ollamaPill" class="pill">Checking Ollama...</span>
+      <nav class="tabs">
+        <button class="tab active" data-tab="chat">Grounded Chat</button>
+        <button class="tab" data-tab="archive">Browse Archive</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-chat" class="view active">
+      <div class="layout">
+        <div class="chat-panel">
+          <div class="filters">
+            <select id="sourceFilter" aria-label="Filter by source">
+              <option value="">All Sources</option>
+              <option value="Financial Express">Financial Express</option>
+              <option value="Livemint">Livemint</option>
+              <option value="Economic Times">Economic Times</option>
+              <option value="Moneycontrol">Moneycontrol</option>
+            </select>
+            <input id="companyFilter" type="text" placeholder="Filter company (e.g. RBI, Adani, TCS)" />
+            <input id="dateFilter" type="date" aria-label="From date" />
+            <button id="clearFilters" class="btn-ghost">Reset</button>
+          </div>
+
+          <div id="messages" class="messages"></div>
+
+          <div class="chips">
+            <button class="chip" data-q="What did RBI announce in its latest policy?">RBI Policy</button>
+            <button class="chip" data-q="What's the latest on Adani Group?">Adani Group</button>
+            <button class="chip" data-q="How did Nifty and Sensex perform recently?">Nifty &amp; Sensex</button>
+            <button class="chip" data-q="What is happening with TCS or Infosys?">IT Stocks</button>
+            <button class="chip" data-q="Who won the 2099 FIFA World Cup on Mars?">Out-of-Archive Test</button>
+          </div>
+
+          <form id="askForm" class="composer">
+            <input id="qInput" type="text" placeholder="Ask a question grounded strictly in the 500-article news archive..." autocomplete="off" required />
+            <button id="askBtn" type="submit">Ask</button>
+          </form>
+        </div>
+
+        <aside class="sidebar">
+          <h3>Corpus Snapshot</h3>
+          <div class="stat-grid">
+            <div class="stat"><span id="statArticles">0</span><small>Articles</small></div>
+            <div class="stat"><span id="statChunks">0</span><small>Chunks</small></div>
+          </div>
+          <div id="sourceBreakdown" class="source-list"></div>
+          <h3 style="margin-top:18px;">Retrieved Sources</h3>
+          <div id="citationsPanel" class="cite-panel">
+            <div class="empty">Ask a question to inspect exact cited excerpts and retrieval scores.</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-archive" class="view">
+      <div class="archive-bar">
+        <input id="archiveSearch" type="text" placeholder="Search headlines or full text..." />
+        <button id="archiveBtn" class="btn-primary">Search</button>
+      </div>
+      <div id="archiveGrid" class="archive-grid"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

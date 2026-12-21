@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseDesk — Stock News Lookup Automation</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">PD</div>
+      <div>
+        <h1>PulseDesk Stock News</h1>
+        <p class="subtitle">Multi-Source NSE/BSE News · Deduplicated · Sentiment & AI Brief</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="ollamaPill" class="pill-status">Checking Ollama...</span>
+      <nav class="tabs">
+        <button class="tab active" data-tab="lookup">Lookup</button>
+        <button class="tab" data-tab="digest">Watchlist Digest</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- LOOKUP VIEW -->
+    <section id="view-lookup" class="view active">
+      <div class="search-hero">
+        <h2>Check what's moving any stock in seconds</h2>
+        <p>Type a company name, NSE symbol, or BSE ticker. We resolve the alias, pull fresh coverage from 3 sources, remove duplicates, and sort newest-first.</p>
+
+        <form id="searchForm" class="search-bar">
+          <input id="queryInput" type="text" placeholder="Try TCS, Tata Consultancy, TCS.NS, Reliance, HDFC Bank..." autocomplete="off" />
+          <select id="daysSelect" aria-label="Time range">
+            <option value="3">Last 3 days</option>
+            <option value="7" selected>Last 7 days</option>
+            <option value="14">Last 14 days</option>
+          </select>
+          <button type="submit" id="searchBtn">Get News</button>
+        </form>
+
+        <div class="examples">
+          <span>Quick try:</span>
+          <button class="chip" data-q="TCS">TCS</button>
+          <button class="chip" data-q="Tata Consultancy">Tata Consultancy</button>
+          <button class="chip" data-q="TCS.NS">TCS.NS</button>
+          <button class="chip" data-q="INFY">INFY</button>
+          <button class="chip" data-q="RELIANCE">RELIANCE</button>
+          <button class="chip" data-q="HDFC Bank">HDFC Bank</button>
+          <button class="chip" data-q="NONEXISTENTZZZ99">Invalid Ticker Test</button>
+        </div>
+      </div>
+
+      <div id="errorBox" class="alert error hidden"></div>
+      <div id="loadingBox" class="loading hidden">Resolving ticker & fetching Google News, Yahoo Finance, and Bing News...</div>
+
+      <div id="resultsWrap" class="hidden">
+        <div class="company-banner">
+          <div>
+            <div class="company-head">
+              <h3 id="stockName"></h3>
+              <span id="stockTickers" class="ticker-badge"></span>
+            </div>
+            <p id="metaLine" class="meta-line"></p>
+          </div>
+          <button id="addWatchBtn" class="btn-outline">+ Add to Watchlist</button>
+        </div>
+
+        <div id="summaryCard" class="summary-card">
+          <div class="summary-head">
+            <span>What's Going On</span>
+            <span id="summaryMode" class="mode-badge"></span>
+          </div>
+          <p id="summaryText"></p>
+        </div>
+
+        <div id="warningsBox" class="alert warn hidden"></div>
+
+        <div id="filterBar" class="filter-bar">
+          <button class="fbtn active" data-sent="all">All</button>
+          <button class="fbtn" data-sent="positive">Positive</button>
+          <button class="fbtn" data-sent="neutral">Neutral</button>
+          <button class="fbtn" data-sent="negative">Negative</button>
+        </div>
+
+        <div id="articlesGrid" class="articles-grid"></div>
+      </div>
+    </section>
+
+    <!-- DIGEST VIEW -->
+    <section id="view-digest" class="view">
+      <div class="digest-head">
+        <div>
+          <h2>Watchlist Digest</h2>
+          <p class="subtitle">On-demand multi-stock news brief (ready to wire into cron / `/schedule`).</p>
+        </div>
+        <button id="runDigestBtn" class="btn-primary">Refresh Digest</button>
+      </div>
+
+      <form id="watchForm" class="watch-form">
+        <input id="watchInput" type="text" placeholder="Add symbol (e.g. TATAMOTORS, SBIN, WIPRO)" />
+        <button type="submit" class="btn-outline">Add Symbol</button>
+      </form>
+      <div id="watchChips" class="watch-chips"></div>
+      <div id="digestLoading" class="loading hidden">Building digest across watchlist...</div>
+      <div id="digestGrid" class="digest-grid"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

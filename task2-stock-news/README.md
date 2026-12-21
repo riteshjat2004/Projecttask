@@ -1,17 +1,16 @@
 # Task 2: Stock News Lookup Automation
 
-Single-input lookup tool that resolves any Indian stock name or ticker (e.g., `TCS`, `Tata Consultancy`, `TCS.NS`, `532540.BO`) to its canonical company, fetches fresh news from **2+ sources**, deduplicates syndicated stories, sorts newest-first, and handles unknown/empty queries gracefully.
+Single-input lookup tool that resolves any Indian stock name or NSE/BSE ticker (`TCS`, `Tata Consultancy`, `TCS.NS`, `532540`) to its canonical company, fetches fresh news concurrently from **3 independent sources** (Google News RSS, Yahoo Finance RSS, Bing News RSS), deduplicates stories, sorts newest-first, tags sentiment, and generates a **"What's going on?"** summary via local **Ollama (`llama3.2:3b`)** (with automatic extractive fallback).
 
-## Planned Architecture
-- `data/nse_bse_seed.json` — Curated high-frequency NSE/BSE symbol → company alias map (fallback autocomplete via Yahoo Finance search API).
-- `app/resolver.py` — Canonical stock/ticker resolver.
-- `app/sources.py` — Async multi-source news fetchers (Google News RSS, Yahoo Finance RSS, Indian market RSS feeds).
-- `app/dedup.py` — URL canonicalization + headline similarity deduplication + recency sorting.
-- `app/sentiment.py` — Lightweight sentiment tagger + optional LLM "What's going on" synthesis.
-- `app/main.py` — FastAPI server + single-input UI + optional watchlist digest endpoint.
+## Features
+- **Smart canonical resolution:** Seed map covering major NSE/BSE stocks + live Yahoo Finance autocomplete fallback.
+- **Multi-source concurrent fetching:** Parallel RSS pulls with clean per-source timeout & warning handling.
+- **Deduplication:** Canonical URL stripping (UTM/tracking params) + headline token Jaccard similarity.
+- **Recency & UX:** Strict newest-first sorting, relative timestamps, sentiment pills (`positive` / `negative` / `neutral`), and **Watchlist Digest** bonus.
 
-## Setup
-```bash
-pip install -r requirements.txt
+## Run Locally
+```powershell
+cd d:\Projecttask\task2-stock-news
 uvicorn app.main:app --reload --port 8002
 ```
+Open `http://localhost:8002`.

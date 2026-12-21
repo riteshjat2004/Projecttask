@@ -1,0 +1,86 @@
+[
+  {
+    "symbol": "TCS",
+    "nse": "TCS.NS",
+    "bse": "TCS.BO",
+    "name": "Tata Consultancy Services",
+    "aliases": ["tata consultancy", "tcs", "tcs ltd", "532540"]
+  },
+  {
+    "symbol": "INFY",
+    "nse": "INFY.NS",
+    "bse": "INFY.BO",
+    "name": "Infosys",
+    "aliases": ["infosys", "infy", "infosys ltd", "500209"]
+  },
+  {
+    "symbol": "RELIANCE",
+    "nse": "RELIANCE.NS",
+    "bse": "RELIANCE.BO",
+    "name": "Reliance Industries",
+    "aliases": ["reliance", "ril", "reliance industries", "500325"]
+  },
+  {
+    "symbol": "HDFCBANK",
+    "nse": "HDFCBANK.NS",
+    "bse": "HDFCBANK.BO",
+    "name": "HDFC Bank",
+    "aliases": ["hdfc", "hdfc bank", "hdfcbank", "500180"]
+  },
+  {
+    "symbol": "ICICIBANK",
+    "nse": "ICICIBANK.NS",
+    "bse": "ICICIBANK.BO",
+    "name": "ICICI Bank",
+    "aliases": ["icici", "icici bank", "icicibank", "532174"]
+  },
+  {
+    "symbol": "WIPRO",
+    "nse": "WIPRO.NS",
+    "bse": "WIPRO.BO",
+    "name": "Wipro",
+    "aliases": ["wipro", "wipro ltd", "507685"]
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "nse": "TATAMOTORS.NS",
+    "bse": "TATAMOTORS.BO",
+    "name": "Tata Motors",
+    "aliases": ["tata motors", "tatamotors", "500570"]
+  },
+  {
+    "symbol": "SBIN",
+    "nse": "SBIN.NS",
+    "bse": "SBIN.BO",
+    "name": "State Bank of India",
+    "aliases": ["sbi", "sbin", "state bank", "state bank of india", "500112"]
+  },
+  {
+    "symbol": "ADANIENT",
+    "nse": "ADANIENT.NS",
+    "bse": "ADANIENT.BO",
+    "name": "Adani Enterprises",
+    "aliases": ["adani", "adani enterprises", "adanient", "512599"]
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "nse": "BHARTIARTL.NS",
+    "bse": "BHARTIARTL.BO",
+    "name": "Bharti Airtel",
+    "aliases": ["airtel", "bharti airtel", "bhartiartl", "532454"]
+  },
+  {
+    "symbol": "ITC",
+    "nse": "ITC.NS",
+    "bse": "ITC.BO",
+    "name": "ITC Limited",
+    "aliases": ["itc", "itc ltd", "itc limited", "500875"]
+  },
+  {
+    "symbol": "LT",
+    "nse": "LT.NS",
+    "bse": "LT.BO",
+    "name": "Larsen & Toubro",
+    "aliases": ["lt", "l&t", "larsen", "larsen and toubro", "larsen & toubro", "500510"]
+  }
+]

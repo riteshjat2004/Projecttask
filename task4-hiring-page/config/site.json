@@ -1,0 +1,28 @@
+{
+  "companyName": "Expontential AI",
+  "roleTitle": "AI Native Innovator",
+  "location": "Remote / Hybrid (India)",
+  "employmentType": "Full-time",
+  "tagline": "Ship real AI products from blank canvas to live users in days, not quarters.",
+  "summary": "We are looking for builders who treat AI as a native material—pairing sharp product judgment with rapid engineering, automation, and storytelling.",
+  "highlights": [
+    {
+      "title": "Zero-to-One Ownership",
+      "description": "Design, build, test, and launch AI agents, automations, and customer-facing experiences end to end."
+    },
+    {
+      "title": "Direct Leverage",
+      "description": "Skip bureaucracy. Prototype in the morning, validate with real users by evening, iterate on truth."
+    },
+    {
+      "title": "Full-Stack Craft",
+      "description": "Move fluidly across LLMs, RAG systems, APIs, motion design, web UX, and data pipelines."
+    }
+  ],
+  "whoYouAre": [
+    "You ship working demos faster than most teams finish writing slide decks.",
+    "You obsess over reliability, edge cases, clean UX, and measurable outcomes.",
+    "You stay curious about new models, tools, and workflows—and know when NOT to use AI."
+  ],
+  "contactEmail": "careers@example.com"
+}

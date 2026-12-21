@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Secrets & env
+.env
+.env.local
+.env.*.local
+
+# Databases & scraped corpora / uploads (keep schemas & examples)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+task4-hiring-page/data/submissions.json
+task4-hiring-page/data/uploads/*
+!task4-hiring-page/data/uploads/.gitkeep
+task5-news-rag/data/raw/*
+!task5-news-rag/data/raw/.gitkeep
+task5-news-rag/data/chroma/*
+!task5-news-rag/data/chroma/.gitkeep
+
+# Media / rendered videos (keep small assets & configs)
+task3-motion-video/assets/*.mp4
+task3-motion-video/out/*.mp4
+task3-motion-video/out/*.mov
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,28 @@
+{
+  "brandTheme": {
+    "background": "#0B0F19",
+    "surface": "#131A2B",
+    "primary": "#6366F1",
+    "accent": "#22D3EE",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8",
+    "fontFamily": "Inter"
+  },
+  "video": {
+    "src": "assets/source_avatar.mp4",
+    "durationSeconds": 60,
+    "fps": 30,
+    "keepOriginalAudio": true
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "layout": "avatar-left-card",
+      "headline": "Replace with synced hook headline",
+      "subline": "Generated from voiceover transcript",
+      "visualType": "kinetic-title"
+    }
+  ]
+}

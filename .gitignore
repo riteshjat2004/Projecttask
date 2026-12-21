@@ -16,6 +16,8 @@ build/
 out/
 *.tsbuildinfo
 
+*.txt
+
 # Secrets & env
 .env
 .env.local

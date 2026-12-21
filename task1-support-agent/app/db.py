@@ -221,3 +221,176 @@ class SupportDatabase:
             "status": "pending_human",
             "created_at": now,
         }
+
+    def list_tickets(self, limit: int = 100) -> list[dict[str, Any]]:
+        with self.connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM tickets ORDER BY updated_at DESC LIMIT ?", (limit,)
+            ).fetchall()
+            tickets: list[dict[str, Any]] = []
+            for r in rows:
+                item = dict(r)
+                notes = conn.execute(
+                    "SELECT author, note, created_at FROM ticket_notes WHERE ticket_id = ? ORDER BY id ASC",
+                    (item["ticket_id"],),
+                ).fetchall()
+                item["notes"] = [dict(n) for n in notes]
+                tickets.append(item)
+            return tickets
+
+    def list_escalations(self, limit: int = 100) -> list[dict[str, Any]]:
+        with self.connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM escalations ORDER BY created_at DESC LIMIT ?", (limit,)
+            ).fetchall()
+            return [dict(r) for r in rows]
+
+    def resolve_escalation(self, escalation_id: str) -> dict[str, Any] | None:
+        with self.connect() as conn:
+            row = conn.execute(
+                "SELECT * FROM escalations WHERE escalation_id = ?", (escalation_id,)
+            ).fetchone()
+            if not row:
+                return None
+            conn.execute(
+                "UPDATE escalations SET status = 'resolved' WHERE escalation_id = ?",
+                (escalation_id,),
+            )
+            if row["ticket_id"]:
+                conn.execute(
+                    "UPDATE tickets SET status = 'in_progress', updated_at = ? WHERE ticket_id = ?",
+                    (utc_now(), row["ticket_id"]),
+                )
+            updated = conn.execute(
+                "SELECT * FROM escalations WHERE escalation_id = ?", (escalation_id,)
+            ).fetchone()
+            return dict(updated) if updated else None
+
+    def append_message(
+        self,
+        session_id: str,
+        role: str,
+        content: str,
+        tool_calls: list[dict[str, Any]] | None = None,
+    ) -> None:
+        import json
+
+        with self.connect() as conn:
+            conn.execute(
+                "INSERT INTO conversations (session_id, role, content, tool_calls_json, created_at) VALUES (?, ?, ?, ?, ?)",
+                (
+                    session_id,
+                    role,
+                    content,
+                    json.dumps(tool_calls) if tool_calls else None,
+                    utc_now(),
+                ),
+            )
+
+    def get_history(self, session_id: str, limit: int = 24) -> list[dict[str, Any]]:
+        import json
+
+        with self.connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT role, content, tool_calls_json, created_at
+                FROM conversations
+                WHERE session_id = ?
+                ORDER BY id DESC
+                LIMIT ?
+                """,
+                (session_id, limit),
+            ).fetchall()
+        history = []
+        for r in reversed(rows):
+            history.append(
+                {
+                    "role": r["role"],
+                    "content": r["content"],
+                    "tool_calls": json.loads(r["tool_calls_json"]) if r["tool_calls_json"] else None,
+                    "created_at": r["created_at"],
+                }
+            )
+        return history
+
+    def clear_session(self, session_id: str) -> None:
+        with self.connect() as conn:
+            conn.execute("DELETE FROM conversations WHERE session_id = ?", (session_id,))
+
+    def get_stats(self) -> dict[str, int]:
+        with self.connect() as conn:
+            total = conn.execute("SELECT COUNT(*) FROM tickets").fetchone()[0]
+            open_count = conn.execute(
+                "SELECT COUNT(*) FROM tickets WHERE status IN ('open', 'in_progress', 'waiting_customer')"
+            ).fetchone()[0]
+            escalated = conn.execute(
+                "SELECT COUNT(*) FROM tickets WHERE status = 'escalated'"
+            ).fetchone()[0]
+            pending_esc = conn.execute(
+                "SELECT COUNT(*) FROM escalations WHERE status = 'pending_human'"
+            ).fetchone()[0]
+            resolved = conn.execute(
+                "SELECT COUNT(*) FROM tickets WHERE status IN ('resolved', 'closed')"
+            ).fetchone()[0]
+            return {
+                "total_tickets": total,
+                "open_tickets": open_count,
+                "escalated_tickets": escalated,
+                "pending_escalations": pending_esc,
+                "resolved_tickets": resolved,
+            }
+
+    def seed_demo_data(self) -> None:
+        """Seed two realistic starter tickets on first run so the dashboard isn't empty."""
+        with self.connect() as conn:
+            count = conn.execute("SELECT COUNT(*) FROM tickets").fetchone()[0]
+            if count > 0:
+                return
+            now = utc_now()
+            conn.execute(
+                """
+                INSERT INTO tickets (
+                    ticket_id, customer_email, customer_name, order_id,
+                    title, description, category, priority, status, created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    "NC-1042A1",
+                    "aarav@example.com",
+                    "Aarav Mehta",
+                    "ORD-8821",
+                    "Express shipment delayed by 4 days",
+                    "Order ORD-8821 (wireless headphones) was promised in 2 days and has not moved past Pune hub.",
+                    "order",
+                    "high",
+                    "in_progress",
+                    now,
+                    now,
+                ),
+            )
+            conn.execute(
+                "INSERT INTO ticket_notes (ticket_id, author, note, created_at) VALUES (?, ?, ?, ?)",
+                ("NC-1042A1", "ai_agent", "Courier tracking escalated with logistics partner.", now),
+            )
+            conn.execute(
+                """
+                INSERT INTO tickets (
+                    ticket_id, customer_email, customer_name, order_id,
+                    title, description, category, priority, status, created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    "NC-2089B4",
+                    "priya@example.com",
+                    "Priya Nair",
+                    "ORD-7910",
+                    "Refund status for unopened keyboard",
+                    "Returned within 30-day window; item inspection completed yesterday.",
+                    "refund",
+                    "medium",
+                    "waiting_customer",
+                    now,
+                    now,
+                ),
+            )
+

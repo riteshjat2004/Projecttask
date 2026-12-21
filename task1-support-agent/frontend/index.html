@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCart — AI Support Agent & Ticketing</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">NC</div>
+      <div>
+        <h1 id="brandTitle">NovaCart Support</h1>
+        <p class="subtitle">AI Support Agent · Tool Calling · Human Handoff</p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <span id="ollamaStatus" class="status-pill checking">Checking Ollama...</span>
+      <nav class="tabs" aria-label="Workspace view">
+        <button class="tab active" data-tab="chat">Customer Chat</button>
+        <button class="tab" data-tab="dashboard">Tickets & Escalations <span id="escBadge" class="badge hidden">0</span></button>
+        <button class="tab" data-tab="policies">Policies</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- CHAT VIEW -->
+    <section id="view-chat" class="view active">
+      <div class="chat-layout">
+        <div class="chat-card">
+          <div class="chat-toolbar">
+            <div class="session-meta">
+              <span class="meta-label">Session</span>
+              <code id="sessionIdLabel"></code>
+            </div>
+            <div class="toolbar-actions">
+              <label class="toggle">
+                <input type="checkbox" id="traceToggle" checked />
+                <span>Show Tool Calls</span>
+              </label>
+              <label class="toggle">
+                <input type="checkbox" id="ttsToggle" />
+                <span>Voice Reply</span>
+              </label>
+              <button id="newChatBtn" class="btn-ghost" title="Start fresh conversation">New Chat</button>
+            </div>
+          </div>
+
+          <div id="messages" class="messages" aria-live="polite"></div>
+
+          <div class="quick-prompts">
+            <button class="chip" data-prompt="My order ORD-9912 arrived damaged and I paid ₹1,800. My email is rohan@example.com">Report Damaged Order</button>
+            <button class="chip" data-prompt="What's happening with my ticket NC-1042A1?">Check Ticket NC-1042A1</button>
+            <button class="chip" data-prompt="Please add a note to NC-1042A1: I still haven't received a courier SMS today.">Update Ticket Note</button>
+            <button class="chip" data-prompt="I want a refund of ₹12,000 for my defective laptop right now!">Refund &gt; ₹5,000 (Escalate)</button>
+            <button class="chip" data-prompt="I'm really frustrated and want to speak to a human manager.">Ask for Human</button>
+            <button class="chip" data-prompt="How long does a password reset link last?">Policy Question</button>
+          </div>
+
+          <form id="chatForm" class="composer">
+            <button type="button" id="micBtn" class="icon-btn" title="Voice input (Web Speech API)">🎤</button>
+            <input
+              id="messageInput"
+              type="text"
+              placeholder="Ask about an order, refund, ticket ID (e.g. NC-1042A1), or policy..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit" id="sendBtn" class="btn-primary">Send</button>
+          </form>
+        </div>
+
+        <aside class="side-panel">
+          <h3>Live Stats</h3>
+          <div class="stats-mini">
+            <div class="stat-box"><span id="miniTotal">0</span><small>Total</small></div>
+            <div class="stat-box"><span id="miniOpen">0</span><small>Open</small></div>
+            <div class="stat-box warn"><span id="miniEsc">0</span><small>Escalated</small></div>
+            <div class="stat-box ok"><span id="miniRes">0</span><small>Resolved</small></div>
+          </div>
+
+          <h3>Recent Tickets</h3>
+          <div id="sideTicketList" class="mini-list"></div>
+
+          <button class="btn-outline full" id="openDashboardBtn">Open Full Dashboard →</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- DASHBOARD VIEW -->
+    <section id="view-dashboard" class="view">
+      <div class="kpi-row">
+        <div class="kpi"><span id="kpiTotal">0</span><label>Total Tickets</label></div>
+        <div class="kpi"><span id="kpiOpen">0</span><label>Active / Open</label></div>
+        <div class="kpi warn"><span id="kpiPendingEsc">0</span><label>Pending Human Handoffs</label></div>
+        <div class="kpi ok"><span id="kpiResolved">0</span><label>Resolved / Closed</label></div>
+      </div>
+
+      <div class="dash-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Human Escalation Queue</h2>
+            <button id="refreshDashBtn" class="btn-ghost">Refresh</button>
+          </div>
+          <div id="escalationList" class="stack-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>All Support Tickets</h2>
+          </div>
+          <div id="ticketList" class="stack-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLICIES VIEW -->
+    <section id="view-policies" class="view">
+      <div class="panel policy-panel">
+        <h2>Ground-Truth Policies Used by the Agent</h2>
+        <p class="muted">The agent is instructed to strictly follow these policies and escalate anything outside them.</p>
+        <pre id="policiesContent" class="policies-pre">Loading...</pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,17 +1,19 @@
 # Task 1: Customer Support Agent with Ticketing
 
-AI support agent for **NovaCart** (configurable via `TASK1_BRAND_NAME` in `.env`) that converses naturally, asks clarifying questions, creates/updates tickets via tool calls, stays grounded in store policies, and escalates to a human with a crisp summary when necessary.
+End-to-end AI support agent prototype for **NovaCart** powered by **local Ollama (`llama3.2:3b`)** with native tool calling, deterministic policy guardrails, voice input/output (Web Speech API), and a live tickets & escalation dashboard.
 
-## Planned Architecture
-- `app/policies.md` — Ground-truth store policies (shipping, refunds, warranty, account resets, escalation rules).
-- `app/db.py` — SQLite schema & CRUD (`tickets`, `ticket_notes`, `conversations`, `escalations`).
-- `app/tools.py` — Tool definitions & handlers (`create_ticket`, `get_ticket`, `update_ticket`, `escalate`).
-- `app/agent.py` — Provider-agnostic LLM tool-calling loop (Gemini / OpenAI / deterministic mock mode).
-- `app/main.py` — FastAPI server serving chat API, ticket dashboard API, and static web UI.
-- `frontend/` — Customer chat UI (with optional Web Speech voice input/output) + support tickets & escalation dashboard.
+## Features
+- **Multi-turn chat agent** grounded in [`app/policies.md`](app/policies.md) (no hallucinated refunds or policies).
+- **Clean tool calling:** `create_ticket`, `get_ticket`, `update_ticket`, and `escalate` (with collapsible live tool-call traces in the UI).
+- **Human handoff guardrails:** Automatically escalates explicit human requests, frustration/legal threats, fraud/locked accounts, and refunds > ₹5,000 ($60) with a concise handoff summary.
+- **Offline fallback mode:** If Ollama isn't running, the prototype automatically switches to deterministic tool-calling mode so every flow remains testable immediately.
+- **Voice bonus:** Microphone voice input and optional spoken replies via browser Web Speech API.
+- **Dashboard:** Live KPI cards, escalation queue with handoff summaries & resolution button, and ticket management with status updates and notes.
 
-## Setup
-```bash
-pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8001
-```
+## Run Locally
+1. (Recommended) Start Ollama (`ollama serve` or launch the Ollama desktop app). Model used: `llama3.2:3b`.
+2. Start the server from `d:\Projecttask\task1-support-agent`:
+   ```bash
+   uvicorn app.main:app --reload --port 8001
+   ```
+3. Open `http://localhost:8001` in your browser.

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Native Innovator — Join Us</title>
+  <meta name="description" content="We're hiring an AI Native Innovator to turn bold ideas into shipped AI products in days, not quarters." />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot"></span>
+        <span id="companyName">Expontential AI</span>
+      </a>
+      <div class="nav-links">
+        <a href="#role">The Role</a>
+        <a href="#who">Who You Are</a>
+        <a href="#apply" class="nav-cta">Apply Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">
+          <span id="employmentType">Full-time</span> · <span id="roleLocation">Remote / Hybrid (India)</span> · Hiring Now
+        </div>
+        <h1 id="roleTitle">AI Native Innovator</h1>
+        <p class="hero-lead" id="tagline">
+          Ship real AI products from blank canvas to live users in days, not quarters.
+        </p>
+        <p class="hero-sub" id="summary">
+          We are looking for builders who treat AI as a native material—pairing sharp product judgment with rapid engineering, automation, and storytelling.
+        </p>
+        <div class="hero-actions">
+          <a href="#apply" class="btn-primary">Express Interest →</a>
+          <a href="#role" class="btn-secondary">Explore the Role</a>
+        </div>
+        <div class="stats-strip">
+          <div><strong>0 → 1</strong><span>Ownership from idea to launch</span></div>
+          <div><strong>Days</strong><span>Not quarters, from demo to live</span></div>
+          <div><strong>High Leverage</strong><span>Small senior builder team</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section id="role" class="section">
+      <div class="section-inner">
+        <span class="kicker">What You'll Do</span>
+        <h2>Build across the entire AI stack</h2>
+        <div id="highlightsGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- WHO YOU ARE -->
+    <section id="who" class="section alt">
+      <div class="section-inner split">
+        <div>
+          <span class="kicker">Who It's For</span>
+          <h2>Builders who ship, not just talk about AI</h2>
+          <p class="muted">We don't care about perfect credentials or ten-page memos. Show us what you've built, automated, broken, and fixed.</p>
+          <ul id="whoList" class="check-list"></ul>
+        </div>
+        <div class="pitch-card">
+          <h3>Why this role is exciting</h3>
+          <ul>
+            <li>Direct seat with founders—zero layers of approval.</li>
+            <li>Budget for frontier models, infra, and rapid experiments.</li>
+            <li>Work spans agents, RAG, automations, web UX, and motion storytelling.</li>
+            <li>Your demos turn directly into products customers use.</li>
+          </ul>
+          <a href="#apply" class="btn-primary full">Start Your Interest Form →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEREST FORM -->
+    <section id="apply" class="section">
+      <div class="section-inner form-wrap">
+        <div class="form-intro">
+          <span class="kicker">Interest Form</span>
+          <h2>Ready to build with us?</h2>
+          <p class="muted">Takes under 2 minutes. Every submission is timestamped and reviewed by our hiring team—no black holes.</p>
+          <div class="trust-note">
+            <span>✓ Validated & duplicate-protected</span>
+            <span>✓ Direct review by founders</span>
+            <span>✓ Optional PDF/DOCX resume</span>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="applyForm" novalidate>
+            <!-- Honeypot spam trap -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="name">Full Name *</label>
+                <input id="name" name="name" type="text" placeholder="Ananya Sharma" required />
+                <span class="err" data-err="name"></span>
+              </div>
+              <div class="field">
+                <label for="email">Email Address *</label>
+                <input id="email" name="email" type="email" placeholder="ananya@example.com" required />
+                <span class="err" data-err="email"></span>
+              </div>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="phone">Phone Number *</label>
+                <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+                <span class="err" data-err="phone"></span>
+              </div>
+              <div class="field">
+                <label for="current_role">Current Role *</label>
+                <input id="current_role" name="current_role" type="text" placeholder="AI Engineer / Product Builder / Founder" required />
+                <span class="err" data-err="current_role"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="portfolio_url">LinkedIn, GitHub, or Portfolio URL *</label>
+              <input id="portfolio_url" name="portfolio_url" type="url" placeholder="https://linkedin.com/in/yourprofile" required />
+              <span class="err" data-err="portfolio_url"></span>
+            </div>
+
+            <div class="field">
+              <label for="why_fit">Why are you a great fit? * <small>(min 30 characters)</small></label>
+              <textarea id="why_fit" name="why_fit" rows="4" placeholder="Share one AI product, agent, or automation you shipped—and what made it actually work..." required></textarea>
+              <div class="char-row">
+                <span class="err" data-err="why_fit"></span>
+                <span id="charCount" class="muted-xs">0 chars</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="resume">Resume / CV <small>(optional · PDF, DOC, DOCX · max 5 MB)</small></label>
+              <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx" />
+              <span class="err" data-err="resume"></span>
+            </div>
+
+            <div id="formBanner" class="banner error hidden"></div>
+
+            <button type="submit" id="submitBtn" class="btn-primary full">Submit Interest →</button>
+          </form>
+
+          <!-- THANK YOU STATE -->
+          <div id="successState" class="success-state hidden">
+            <div class="success-icon">✓</div>
+            <h3>Interest received!</h3>
+            <p id="successMsg"></p>
+            <div class="ref-box">Reference ID: <code id="refId"></code></div>
+            <p class="muted-xs">We'll review your links and reach out if there's a strong match.</p>
+            <button id="resetBtn" class="btn-secondary" type="button">Submit another response</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="footerBrand">Expontential AI — AI Native Innovator</span>
+      <a href="/admin">Hiring Team Admin →</a>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

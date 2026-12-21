@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — AI Native Innovator Submissions</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="admin-body">
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="/"><span class="brand-dot"></span><span>Hiring Admin Console</span></a>
+      <a href="/" class="btn-secondary">← Back to Landing Page</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="section-inner">
+      <div class="admin-auth">
+        <h2>Review Candidate Submissions</h2>
+        <p class="muted">Enter your `TASK4_ADMIN_TOKEN` (default local token: <code>dev-admin-123</code>).</p>
+        <form id="authForm" class="auth-row">
+          <input id="tokenInput" type="password" placeholder="Admin token" required />
+          <button type="submit" class="btn-primary">Load Submissions</button>
+          <a id="csvBtn" class="btn-secondary hidden" href="#" download>Export CSV</a>
+        </form>
+        <div id="adminErr" class="banner error hidden"></div>
+      </div>
+
+      <div id="adminSummary" class="muted" style="margin: 14px 0;"></div>
+      <div id="tableWrap" class="table-wrap hidden">
+        <table class="subs-table">
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Submitted</th>
+              <th>Candidate</th>
+              <th>Current Role</th>
+              <th>Why Fit</th>
+              <th>Links & Resume</th>
+            </tr>
+          </thead>
+          <tbody id="subsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const authForm = document.getElementById("authForm");
+    const tokenInput = document.getElementById("tokenInput");
+    const adminErr = document.getElementById("adminErr");
+    const subsBody = document.getElementById("subsBody");
+    const tableWrap = document.getElementById("tableWrap");
+    const csvBtn = document.getElementById("csvBtn");
+    const adminSummary = document.getElementById("adminSummary");
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    authForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      adminErr.classList.add("hidden");
+      const token = tokenInput.value.trim();
+      const res = await fetch("/api/admin/submissions", { headers: { "X-Admin-Token": token } });
+      if (!res.ok) {
+        adminErr.textContent = "Invalid admin token. Check TASK4_ADMIN_TOKEN in .env (default: dev-admin-123).";
+        adminErr.classList.remove("hidden");
+        tableWrap.classList.add("hidden");
+        csvBtn.classList.add("hidden");
+        return;
+      }
+      const data = await res.json();
+      adminSummary.textContent = `${data.total} total submission(s).`;
+      csvBtn.href = `/api/admin/submissions.csv?token=${encodeURIComponent(token)}`;
+      csvBtn.classList.remove("hidden");
+      subsBody.innerHTML = data.submissions
+        .map(
+          (r) => `
+          <tr>
+            <td><code>${esc(r.submission_id)}</code></td>
+            <td>${esc(new Date(r.submitted_at).toLocaleString())}</td>
+            <td><strong>${esc(r.name)}</strong><br/><small>${esc(r.email)} · ${esc(r.phone)}</small></td>
+            <td>${esc(r.current_role)}</td>
+            <td class="why-cell">${esc(r.why_fit)}</td>
+            <td>
+              <a href="${esc(r.portfolio_url)}" target="_blank" rel="noopener">Portfolio</a>
+              ${
+                r.resume_stored_name
+                  ? `<br/><a href="/api/admin/resumes/${encodeURIComponent(r.resume_stored_name)}?token=${encodeURIComponent(token)}">Resume (${esc(r.resume_original_name)})</a>`
+                  : ""
+              }
+            </td>
+          </tr>`
+        )
+        .join("");
+      tableWrap.classList.remove("hidden");
+    });
+  </script>
+</body>
+</html>
